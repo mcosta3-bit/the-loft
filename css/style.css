@@ -46,7 +46,7 @@ main { max-width: 1000px; margin: 0 auto; padding: 18px 16px 70px; }
 
 /* top bar */
 .top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 18px; background: color-mix(in srgb, var(--bg) 72%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
-.brand { background: none; border: 0; font-weight: 700; font-size: 1.2rem; display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 12px; }
+.brand { white-space: nowrap; background: none; border: 0; font-weight: 700; font-size: 1.2rem; display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 12px; }
 .brand .logo { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: var(--grad); color: #fff; font-size: 1.15rem; box-shadow: 0 6px 18px -6px rgba(200, 107, 255, .8); }
 .stats { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
 .stat { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; font-size: .95rem; display: flex; align-items: center; gap: 7px; backdrop-filter: blur(10px); }

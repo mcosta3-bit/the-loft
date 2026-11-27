@@ -8,8 +8,10 @@ aquarium she stocks with fish. Progress saves in the browser on the device she u
 
 * Open `index.html` in any modern browser (Chrome, Safari, Edge, Firefox). Phone, tablet and laptop all work.
 * It needs internet the first time for the math font (KaTeX) and the display font; after that it is light.
-* Progress lives in that browser's storage. To move it to another device, use **For grown-ups → Back up
-  progress**, copy the code, and paste it on the other device with **Paste a code…**.
+* The live site is the Netlify deployment of the GitHub repo `mcosta3-bit/the-loft`; every push to `main`
+  redeploys it in about 30 seconds. Opening `index.html` from the folder also works.
+* Progress lives in that browser's storage. To move it to another device, open the **gear icon → Stats &
+  settings → Back up progress**, copy the code, and paste it on the other device with **Paste a code…**.
 
 ## What she sees
 
@@ -22,6 +24,8 @@ aquarium she stocks with fish. Progress saves in the browser on the device she u
 | **Pick a Skill** | Every skill, by unit, with a mastery bar. |
 | **Shop / Decorate** | Spend coins; place items; paint the walls. Fish need a tank first. |
 | **Recommended lesson** | Appears on the home screen when one slip type has shown up 2+ times this week: a two-minute rule/example/trap card, then a 4-problem drill on exactly that slip. |
+| **In class this week** | A card on the home screen. She (or you) taps Change and picks the unit or the specific skills her class is on; Today's Quest leans on those for ten days, then asks whether she is still on them. "Follow the calendar" returns to the FCPS schedule. |
+| **Gear icon → Stats & settings** | Written to her, but this is your page too: time, accuracy, careless-slip rate, the slip tracker, her written work, mastery by unit, what the engine has learned, and all settings (appearance, round length, Check-First mode, sound, backup, reset). There is deliberately no "parents" label anywhere she can see. |
 
 ## How it responds to *her*
 
@@ -52,7 +56,7 @@ aquarium she stocks with fish. Progress saves in the browser on the device she u
   break after two in a row.
 * Let her pick the quest. Autonomy matters more than coverage; the engine keeps the coverage honest.
 * When a slip type keeps appearing, do the recommended two-minute lesson together once, then let her drill alone.
-* Look at **For grown-ups** once a week: the slip tracker, "what the Loft has learned", and her written work.
+* Look at the gear icon page once a week: the slip tracker, "what the Loft has learned", and her written work.
 
 ## Curriculum mapping
 
@@ -73,7 +77,14 @@ Based on the FCPS Pre-Algebra curriculum page (unit order for 2025–26) and the
 
 Quarter windows used for "Today's Quest" (approximate FCPS 2026–27): Q1 Aug 24–Oct 30 (units 1–3),
 Q2 Nov 2–Jan 22 (units 4–5), Q3 Jan 25–Apr 2 (units 6–8), Q4 Apr 5–Jun 12 (units 8–9). If her class is
-ahead or behind, set **Focus units** in the grown-up view.
+ahead or behind, use the **In class this week** card on the home screen (or Focus units under the gear icon).
+
+## Updating the game
+
+The code lives at github.com/mcosta3-bit/the-loft and Netlify deploys `main` automatically.
+Working loop: describe the change (her complaints are the best input) → Claude edits and runs the content tests
+(`osascript -l JavaScript test/run-tests.js js/skills/*.js` and `test/smoke.js`) → commit → push → she refreshes.
+Bigger features go on a branch; turn on Netlify branch deploys to get a preview URL per branch. Ideas go in `TODO.md`.
 
 ## Files
 
